@@ -1,0 +1,13 @@
+const ROLES = require('./roles')
+
+const ROLE_COMPOSITION = [
+  ROLES.SHERIFF,
+  ROLES.BANDIT,
+  ROLES.RENEGADE,
+  ROLES.BANDIT,
+  ROLES.VICE,
+  ROLES.BANDIT,
+  ROLES.VICE
+]
+
+module.exports = ROLE_COMPOSITION
